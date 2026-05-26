@@ -1,0 +1,83 @@
+[
+  {
+    "id": "tagesschau-politics",
+    "name": "tagesschau Innenpolitik",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/index~rss2.xml",
+    "category": "politics",
+    "language": "de",
+    "weight": 100
+  },
+  {
+    "id": "tagesschau-economy",
+    "name": "tagesschau Wirtschaft",
+    "url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+    "category": "economy",
+    "language": "de",
+    "weight": 100
+  },
+  {
+    "id": "tagesschau-economy-cycle",
+    "name": "tagesschau Konjunktur",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/index~rss2.xml",
+    "category": "economy",
+    "language": "de",
+    "weight": 95
+  },
+  {
+    "id": "bundesregierung-compact",
+    "name": "Bundesregierung kompakt",
+    "url": "https://www.bundesregierung.de/service/rss/breg-de/1151242/feed.xml",
+    "category": "politics",
+    "language": "de",
+    "weight": 90
+  },
+  {
+    "id": "bundesregierung-press",
+    "name": "Bundesregierung Pressemitteilungen",
+    "url": "https://www.bundesregierung.de/service/rss/breg-de/1151244/feed.xml",
+    "category": "politics",
+    "language": "de",
+    "weight": 88
+  },
+  {
+    "id": "zeit-politics",
+    "name": "ZEIT Politik",
+    "url": "https://newsfeed.zeit.de/politik/index",
+    "category": "politics",
+    "language": "de",
+    "weight": 80
+  },
+  {
+    "id": "zeit-economy",
+    "name": "ZEIT Wirtschaft",
+    "url": "https://newsfeed.zeit.de/wirtschaft/index",
+    "category": "economy",
+    "language": "de",
+    "weight": 80
+  },
+  {
+    "id": "spiegel-politics",
+    "name": "DER SPIEGEL Politik",
+    "url": "https://www.spiegel.de/politik/index.rss",
+    "category": "politics",
+    "language": "de",
+    "weight": 75
+  },
+  {
+    "id": "spiegel-economy",
+    "name": "DER SPIEGEL Wirtschaft",
+    "url": "https://www.spiegel.de/wirtschaft/index.rss",
+    "category": "economy",
+    "language": "de",
+    "weight": 75
+  },
+  {
+    "id": "bundesbank-latest",
+    "name": "Deutsche Bundesbank",
+    "url": "https://www.bundesbank.de/service/rss/en/633306/feed.rss",
+    "category": "economy",
+    "language": "en",
+    "weight": 70
+  }
+]
+

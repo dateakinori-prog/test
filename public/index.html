@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#151515">
+    <title>德国政经新闻看板</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Deutschland Daily</p>
+          <h1>德国政经新闻看板</h1>
+        </div>
+        <div class="today-block">
+          <span id="todayLabel">--</span>
+          <button class="icon-button" id="refreshButton" type="button" aria-label="刷新新闻">
+            <span aria-hidden="true">↻</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="control-panel" aria-label="筛选">
+          <div class="control-row">
+            <div class="segmented" role="group" aria-label="新闻类型">
+              <button type="button" data-category="all" class="is-active">全部</button>
+              <button type="button" data-category="politics">政治</button>
+              <button type="button" data-category="economy">经济</button>
+            </div>
+            <div class="segmented" role="group" aria-label="时间范围">
+              <button type="button" data-range="today" class="is-active">今日</button>
+              <button type="button" data-range="week">近 7 天</button>
+              <button type="button" data-range="all">全部</button>
+            </div>
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="searchInput" type="search" placeholder="搜索关键词、来源或标题">
+            </label>
+          </div>
+
+          <div class="metrics" aria-live="polite">
+            <div>
+              <span class="metric-value" id="visibleCount">0</span>
+              <span class="metric-label">当前列表</span>
+            </div>
+            <div>
+              <span class="metric-value" id="sourceCount">0</span>
+              <span class="metric-label">可用来源</span>
+            </div>
+            <div>
+              <span class="metric-value" id="lastUpdated">--</span>
+              <span class="metric-label">最近刷新</span>
+            </div>
+          </div>
+        </section>
+
+        <aside class="insight-panel" aria-label="来源和焦点">
+          <section>
+            <h2>焦点词</h2>
+            <div class="topic-list" id="topicList"></div>
+          </section>
+          <section>
+            <h2>来源状态</h2>
+            <div class="source-list" id="sourceList"></div>
+          </section>
+        </aside>
+
+        <section class="news-panel" aria-label="新闻列表">
+          <div class="state-line" id="stateLine">正在加载新闻...</div>
+          <div class="news-list" id="newsList"></div>
+        </section>
+      </main>
+    </div>
+
+    <template id="articleTemplate">
+      <article class="news-card">
+        <a class="visual" target="_blank" rel="noopener noreferrer"></a>
+        <div class="article-body">
+          <div class="article-meta">
+            <span class="category-pill"></span>
+            <span class="source-name"></span>
+            <time></time>
+          </div>
+          <h2><a target="_blank" rel="noopener noreferrer"></a></h2>
+          <p></p>
+        </div>
+      </article>
+    </template>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
+
